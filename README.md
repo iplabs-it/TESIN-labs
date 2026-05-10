@@ -1,6 +1,6 @@
-# TESIN Labs — Telecommunications and Computer Networks
+# TESIN Labs — Internet Networking Techniques
 
-Lab exercises for the TESIN (Telekomunikacja i Sieci Komputerowe) course, built with [Containerlab](https://containerlab.dev/) and [FRR (Free Range Routing)](https://frrouting.org/).
+Lab exercises for the TESIN (Techniki Sieciowe Internetu) course, built with [Containerlab](https://containerlab.dev/) and [FRR (Free Range Routing)](https://frrouting.org/).
 
 Each lab provides a pre-configured network topology that students deploy as lightweight Linux containers and then configure routing protocols interactively using `vtysh`.
 
