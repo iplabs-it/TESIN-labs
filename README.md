@@ -9,6 +9,7 @@ Each lab provides a pre-configured network topology that students deploy as ligh
 | # | Branch | Topic | Status |
 |---|--------|-------|--------|
 | 1 | `rip` | RIP | Released |
+| 2 | `bgp` | BGP | Released |
 
 Labs are released sequentially during the semester. When a lab becomes available, your instructor will let you know.
 
